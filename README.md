@@ -66,7 +66,7 @@
 
 BuildItOmi provides AI‑powered development tools that let users create websites, automate software builds, and manage work workflows. Its flagship products—Omi Build, Omi CLI, and Omi Work—combine generative AI with low‑code interfaces to accelerate application delivery, streamline code engineering, and orchestrate task execution. The platform offers a freemium model with usage credits and integrates with popular services via RESTful APIs.
 
-**Areas:** App Builder · AI Gateway · Usage Credits
+**Areas:** App Builder · AI Gateway · Usage Credits · Low Code · Generative AI · Automation
 
 ## BuildItOmi on APIs.io
 
@@ -108,6 +108,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://api.builditomi.com/pricing)
 - [Support](https://help.builditomi.com)
 - [Changelog](https://api.builditomi.com/changelog)
+- [Security](https://work.builditomi.com/security)
 - [Trust centre](https://app.builditomi.com/trust)
 - [Terms of service](https://builditomi.com/legal/terms)
 - [Privacy policy](https://builditomi.com/legal/privacy)
