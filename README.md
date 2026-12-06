@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BuildItOmi provides AI‑powered development tools that let users create websites, automate software builds, and manage work workflows. Its flagship products—Omi Build, Omi CLI, and Omi Work—combine generative AI with low‑code interfaces to accelerate application delivery, streamline code engineering, and orchestrate task execution. The platform offers a freemium model with usage credits and integrates with popular services via RESTful APIs.
+BuildItOmi provides AI‑powered development tools that let users create websites, automate software builds, and manage work workflows. Its flagship products—Omi Build, Omi CLI, and Omi Work—combine generative AI with low‑code interfaces to accelerate application delivery, streamline code engineering, and orchestrate task execution. The platform offers a freemium model with usage credits and integrates with popular services via RESTful APIs. BuildItOmi also supports custom extensions, webhooks for event-driven integrations, and detailed analytics dashboards for monitoring usage and performance across projects. Developers can leverage SDKs in multiple languages, benefit from comprehensive documentation, and access a community forum for support and best practices.
 
-**Areas:** App Builder · AI Gateway · Usage Credits · Low Code · Generative AI · Automation
+**Areas:** App Builder · AI Gateway · Usage Credits · Low Code · Developer Tools · Automation
 
 ## BuildItOmi on APIs.io
 
