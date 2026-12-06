@@ -64,17 +64,27 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BuildItOmi is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+BuildItOmi provides AI‑powered development tools that let users create websites, automate software builds, and manage work workflows. Its flagship products—Omi Build, Omi CLI, and Omi Work—combine generative AI with low‑code interfaces to accelerate application delivery, streamline code engineering, and orchestrate task execution. The platform offers a freemium model with usage credits and integrates with popular services via RESTful APIs.
 
-**Areas:** API · App Builder · AI Gateway · Usage Credits
+**Areas:** App Builder · AI Gateway · Usage Credits
 
 ## BuildItOmi on APIs.io
 
 Everything profiled for BuildItOmi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/builditomi-com/](https://apis.io/providers/builditomi-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [BuildItOmi API](https://apis.io/apis/builditomi-com/builditomi-com-api/) — BuildItOmi API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-05); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [BuildItOmi API Rules](https://apis.io/rules/builditomi-com/builditomi-com-rules/)
 
 #### Security (1)
 
@@ -92,7 +102,7 @@ Published plans, tiers and prices.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://api.builditomi.com)
+- [Website](https://builditomi.com)
 - [Documentation](https://api.builditomi.com/docs)
 - [Getting started](https://api.builditomi.com/quickstart)
 - [Pricing](https://api.builditomi.com/pricing)
@@ -105,25 +115,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.2** — thin · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 29.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 32.1 |
+| Discoverability | 39.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 28.6 |
 | Developer ergonomics | 42.9 |
-| Access clarity | 65.5 |
+| Access clarity | 68.1 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
@@ -142,6 +152,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
 
